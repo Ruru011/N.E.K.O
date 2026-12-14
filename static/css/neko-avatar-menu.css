@@ -533,7 +533,9 @@
   animation-timing-function: cubic-bezier(.3, .6, .4, 1); animation-delay: calc(var(--nk-rise-delay, 0ms) + 160ms); animation-fill-mode: both; }
 .nk-quick__who { min-width: 0; flex: 1; }
 .nk-quick__name {
-  font: var(--nk-type-title); letter-spacing: var(--nk-type-title-track);
+  font: var(--nk-type-title);
+  font-size: calc(var(--nk-fs-xl) + 1px);
+  letter-spacing: var(--nk-type-title-track);
   overflow-x: clip; overflow-y: visible; text-overflow: ellipsis; white-space: nowrap;
   text-box: trim-both cap alphabetic;   /* 右边的昼夜钮对着名字的中线：见样式库「同一行里的对齐」 */
 }
